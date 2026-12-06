@@ -675,3 +675,14 @@ img, video {
     outline: 2px dashed black;
     outline-offset: 4px;
 }
+
+
+/* --- INLINE TEXT LINKS --- */
+section p a {
+    color: #000;
+    font-weight: bold;
+    text-decoration: underline;
+}
+section p a:hover {
+    color: #666;
+}
