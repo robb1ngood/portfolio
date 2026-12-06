@@ -4,20 +4,32 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Márk Mucska | Portfolio 2026</title>
+    <meta name="description" content="Portfolio of Márk Mucska, computer science student and technical designer from Pécs, Hungary. Game projects in Unity, Godot and Construct 3.">
+    <meta property="og:title" content="Márk Mucska | Portfolio 2026">
+    <meta property="og:description" content="Portfolio of Márk Mucska, computer science student and technical designer from Pécs, Hungary. Game projects in Unity, Godot and Construct 3.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="media/graphics/hero.png">
+    <link rel="alternate" hreflang="en" href="index.html">
+    <link rel="alternate" hreflang="hu" href="index_hu.html">
+    <link rel="alternate" hreflang="de" href="index_de.html">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
     <nav>
         <a href="#hero" class="nav-logo">Márk Mucska's Portfolio 2026</a>
-        <ul class="nav-links">
+        <button class="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="nav-links">☰</button>
+        <ul class="nav-links" id="nav-links">
             <li><a href="#about">About</a></li>
             <li><a href="#sneak">Projects</a></li>
             <li><a href="#ideas">Ideas</a></li>
             <li><a href="#experience">Playtesting</a></li>
             <li><a href="#contact">Contact</a></li>
             <li class="lang-dropdown">
-                <button class="lang-btn">Language ▾</button>
+                <button class="lang-btn" aria-haspopup="true" aria-expanded="false">Language ▾</button>
                 <div class="lang-menu">
                     <a href="index.html">English</a>
                     <a href="index_hu.html">Magyar</a>
@@ -27,8 +39,8 @@
         </ul>
     </nav>
 
-    <img src="media/graphics/left_side_fix.png" class="side-art left-art sketch-asset">
-    <img src="media/graphics/right_side_fix.png" class="side-art right-art sketch-asset">
+    <img src="media/graphics/left_side_fix.png" class="side-art left-art sketch-asset" alt="" aria-hidden="true">
+    <img src="media/graphics/right_side_fix.png" class="side-art right-art sketch-asset" alt="" aria-hidden="true">
 
     <div class="container">
         <header id="hero" class="site-header reveal">
@@ -57,10 +69,10 @@
             <!-- Split text and image on bottom -->
             <div class="about-bottom">
                 <div class="about-bottom-text">
-                    <p>I thrive in collaborative environments where technical constraints meet creative problem-solving. I have a strong passion for creating something that means something for people. I am currently seeking a summer internship where I can contribute to a production pipeline and learn from industry veterans. In my free time I love to play video games, do origami, write game reviews on Steam and create funny videos for my friends out of clips recorded from gaming sessions..</p>
+                    <p>I thrive in collaborative environments where technical constraints meet creative problem-solving. I have a strong passion for creating something that means something for people. I am currently seeking a summer internship where I can contribute to a production pipeline and learn from industry veterans. In my free time I love to play video games, do origami, write game reviews on Steam and create funny videos for my friends out of clips recorded from gaming sessions.</p>
                 </div>
                 <div class="about-image-container">
-                    <img src="media/graphics/me.png" alt="Márk Mucska pointing" class="about-img">
+                    <img src="media/graphics/me.png" alt="Márk Mucska pointing" class="about-img" loading="lazy">
                     <span class="me-caption">- Me</span>
                 </div>
             </div>
@@ -71,24 +83,23 @@
             <br>
             <span class="project-meta">Lead Programmer & Technical Designer | Unity (C#) | 1 Week (Utrecht Summer School)</span>
             
-            </section>
             
             <p>Developed during an intensive 5-day Game Design & Development program in Utrecht, focusing on rapid prototyping and cross-disciplinary collaboration. The goal was to design and prototype a <b>co-op puzzle game</b> from scratch within five days, centered around the prompt: <b>"Cheese."</b></p>
             
-            <img src="media/sneak/sneak_4.png" class="feature-img hover-lift" alt="Title Screen">
+            <img src="media/sneak/sneak_4.png" class="feature-img hover-lift" alt="Title Screen" loading="lazy">
             
             <p>Working as a small <b>3-person team</b> against larger groups of 5, we had to rapidly prototype mechanics that felt polished enough for a <b>"Best Game"</b> showcase. As the primary developer, I focused on the "glue" that made the game playable: <b>scripting player systems for co-op movement, building a modular interactable framework for puzzles, acting as the technical anchor for level integration, and collaborating on puzzle design.</b></p>
 
             <div class="gallery-grid dynamic-grid">
-                <img src="media/sneak/sneak_6.png" class="hover-lift">
-                <img src="media/sneak/sneak_1.gif" class="hover-lift">
-                <img src="media/sneak/sneak_2.gif" class="hover-lift">
-                <img src="media/sneak/sneak_3.gif" class="hover-lift">
+                <img src="media/sneak/sneak_6.png" class="hover-lift" alt="Squeak or Sneak level overview" loading="lazy">
+                <video src="media/sneak/sneak_1.mp4" poster="media/sneak/sneak_1.jpg" class="hover-lift" loop muted playsinline aria-label="Gameplay clip"></video>
+                <video src="media/sneak/sneak_2.mp4" poster="media/sneak/sneak_2.jpg" class="hover-lift" loop muted playsinline aria-label="Gameplay clip"></video>
+                <video src="media/sneak/sneak_3.mp4" poster="media/sneak/sneak_3.jpg" class="hover-lift" loop muted playsinline aria-label="Gameplay clip"></video>
             </div>
 
-            <p>Out of 6 competing teams, Sneak and Squeak won the <b>"Best Game"</b> award. Despite being the smallest team, we delivered the most stable and mechanically complete experience, proving our ability to prioritize "fun factor" and technical stability under a tight deadline.</p>
+            <p>Out of 6 competing teams, Squeak or Sneak won the <b>"Best Game"</b> award. Despite being the smallest team, we delivered the most stable and mechanically complete experience, proving our ability to prioritize "fun factor" and technical stability under a tight deadline.</p>
             
-            <img src="media/sneak/sneak_5.png" class="hover-lift" style="max-width: 500px; margin: 2rem auto; display: block;" alt="Caught Screen">
+            <img src="media/sneak/sneak_5.png" class="hover-lift" style="max-width: 500px; margin: 2rem auto; display: block;" alt="Caught Screen" loading="lazy">
         </section>
 
         <section id="doodle" class="reveal">
@@ -108,10 +119,10 @@
             </ul>
 
             <div class="gallery-grid dynamic-grid">
-                <img src="media/doodle/doodle_1.gif" class="doodle-run-frame hover-lift">
-                <img src="media/doodle/doodle_2.gif" class="doodle-run-frame hover-lift">
-                <img src="media/doodle/doodle_3.gif" class="doodle-run-frame hover-lift">
-                <img src="media/doodle/doodle_4.gif" class="doodle-run-frame hover-lift">
+                <video src="media/doodle/doodle_1.mp4" poster="media/doodle/doodle_1.jpg" class="doodle-run-frame hover-lift" loop muted playsinline aria-label="Gameplay clip"></video>
+                <video src="media/doodle/doodle_2.mp4" poster="media/doodle/doodle_2.jpg" class="doodle-run-frame hover-lift" loop muted playsinline aria-label="Gameplay clip"></video>
+                <video src="media/doodle/doodle_3.mp4" poster="media/doodle/doodle_3.jpg" class="doodle-run-frame hover-lift" loop muted playsinline aria-label="Gameplay clip"></video>
+                <video src="media/doodle/doodle_4.mp4" poster="media/doodle/doodle_4.jpg" class="doodle-run-frame hover-lift" loop muted playsinline aria-label="Gameplay clip"></video>
             </div>
 
             <p>The result is a fully playable, end-to-end platforming experience that gave me a deep understanding of how interactions affect player frustration and satisfaction.</p>
@@ -123,14 +134,14 @@
             <p>I constantly <b>sketch and prototype new mechanics</b> to explore experimental game loops. I have a couple of ideas and sketches which I would like to show off here.</p>
 
             <div class="ideas-grid dynamic-grid">
-                <div class="idea-item" onclick="openLB('ideas',0)"><img src="media/ideas/bullet_plat.png" class="idea-frame"><p><strong>Bullet Platformer</strong></p></div>
-                <div class="idea-item" onclick="openLB('ideas',1)"><img src="media/ideas/infinijump.png" class="idea-frame"><p><strong>Infinijump</strong></p></div>
-                <div class="idea-item" onclick="openLB('ideas',2)"><img src="media/ideas/possum.png" class="idea-frame"><p><strong>Possum Game</strong></p></div>
-                <div class="idea-item" onclick="openLB('ideas',3)"><img src="media/ideas/indiv.png" class="idea-frame"><p><strong>Individualist</strong></p></div>
-                <div class="idea-item" onclick="openLB('ideas',4)"><img src="media/ideas/sneeze_sim.png" class="idea-frame"><p><strong>Sneeze Simulator</strong></p></div>
-                <div class="idea-item" onclick="openLB('ideas',5)"><img src="media/ideas/speed.png" class="idea-frame"><p><strong>Speed Concept</strong></p></div>
-                <div class="idea-item" onclick="openLB('ideas',6)"><img src="media/ideas/concept_art.png" class="idea-frame"><p><strong>Environment Concept</strong></p></div>
-                <div class="idea-item" onclick="openLB('ideas',7)"><img src="media/ideas/ideas.png" class="idea-frame"><p><strong>Strange Objects/Creatures</strong></p></div>
+                <div class="idea-item" role="button" tabindex="0" onclick="openLB('ideas',0)"><img src="media/ideas/bullet_plat.png" class="idea-frame" alt="Bullet Platformer" loading="lazy"><p><strong>Bullet Platformer</strong></p></div>
+                <div class="idea-item" role="button" tabindex="0" onclick="openLB('ideas',1)"><img src="media/ideas/infinijump.png" class="idea-frame" alt="Infinijump" loading="lazy"><p><strong>Infinijump</strong></p></div>
+                <div class="idea-item" role="button" tabindex="0" onclick="openLB('ideas',2)"><img src="media/ideas/possum.png" class="idea-frame" alt="Possum Game" loading="lazy"><p><strong>Possum Game</strong></p></div>
+                <div class="idea-item" role="button" tabindex="0" onclick="openLB('ideas',3)"><img src="media/ideas/indiv.png" class="idea-frame" alt="Individualist" loading="lazy"><p><strong>Individualist</strong></p></div>
+                <div class="idea-item" role="button" tabindex="0" onclick="openLB('ideas',4)"><img src="media/ideas/sneeze_sim.png" class="idea-frame" alt="Sneeze Simulator" loading="lazy"><p><strong>Sneeze Simulator</strong></p></div>
+                <div class="idea-item" role="button" tabindex="0" onclick="openLB('ideas',5)"><img src="media/ideas/speed.png" class="idea-frame" alt="Speed Concept" loading="lazy"><p><strong>Speed Concept</strong></p></div>
+                <div class="idea-item" role="button" tabindex="0" onclick="openLB('ideas',6)"><img src="media/ideas/concept_art.png" class="idea-frame" alt="Environment Concept" loading="lazy"><p><strong>Environment Concept</strong></p></div>
+                <div class="idea-item" role="button" tabindex="0" onclick="openLB('ideas',7)"><img src="media/ideas/ideas.png" class="idea-frame" alt="Strange Objects/Creatures" loading="lazy"><p><strong>Strange Objects/Creatures</strong></p></div>
             </div>
         </section>
 
@@ -157,7 +168,7 @@
                 <a href="https://www.youtube.com/@robbingisgood" target="_blank">Youtube</a>
             </div>
             
-            <img src="media/graphics/bottom_of_page.png" class="footer-art sketch-asset" alt="Footer sketch art">
+            <img src="media/graphics/bottom_of_page.png" class="footer-art sketch-asset" alt="Footer sketch art" loading="lazy">
             
             <p style="margin-top: 2rem; font-size: 0.7rem; color: #888; display: block; background: transparent;">© 2026 MÁRK MUCSKA</p>
         </footer>
@@ -273,6 +284,45 @@
         }
       });
     });
+    // Mobile menu toggle
+    const nav = document.querySelector('nav');
+    const navToggle = document.querySelector('.nav-toggle');
+    navToggle.addEventListener('click', () => {
+        const open = nav.classList.toggle('nav-open');
+        navToggle.setAttribute('aria-expanded', open);
+    });
+    document.querySelectorAll('.nav-links a[href^="#"]').forEach(a => a.addEventListener('click', () => {
+        nav.classList.remove('nav-open');
+        navToggle.setAttribute('aria-expanded', 'false');
+    }));
+
+    // Language menu: open on tap/click as well as hover
+    const langDrop = document.querySelector('.lang-dropdown');
+    const langBtn = document.querySelector('.lang-btn');
+    langBtn.addEventListener('click', e => {
+        e.stopPropagation();
+        const open = langDrop.classList.toggle('open');
+        langBtn.setAttribute('aria-expanded', open);
+    });
+    document.addEventListener('click', e => {
+        if (!langDrop.contains(e.target)) {
+            langDrop.classList.remove('open');
+            langBtn.setAttribute('aria-expanded', 'false');
+        }
+    });
+
+    // Idea cards: open with Enter/Space for keyboard users
+    document.querySelectorAll('.idea-item').forEach(item => item.addEventListener('keydown', e => {
+        if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); item.click(); }
+    }));
+    // Play gameplay clips only while they are on screen (saves battery and data)
+    const clipObserver = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) entry.target.play().catch(() => {});
+            else entry.target.pause();
+        });
+    }, { threshold: 0.25 });
+    document.querySelectorAll('.gallery-grid video').forEach(v => clipObserver.observe(v));
     </script>
 </body>
 </html>

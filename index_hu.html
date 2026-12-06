@@ -4,20 +4,32 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Mucska Márk | Portfólió 2026</title>
+    <meta name="description" content="Mucska Márk portfóliója: programtervező informatikus hallgató és technical designer Pécsről. Játékprojektek Unity, Godot és Construct 3 alatt.">
+    <meta property="og:title" content="Mucska Márk | Portfólió 2026">
+    <meta property="og:description" content="Mucska Márk portfóliója: programtervező informatikus hallgató és technical designer Pécsről. Játékprojektek Unity, Godot és Construct 3 alatt.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="media/graphics/hero.png">
+    <link rel="alternate" hreflang="en" href="index.html">
+    <link rel="alternate" hreflang="hu" href="index_hu.html">
+    <link rel="alternate" hreflang="de" href="index_de.html">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
     <nav>
         <a href="#hero" class="nav-logo">Mucska Márk Portfólió 2026</a>
-        <ul class="nav-links">
+        <button class="nav-toggle" aria-label="Menü" aria-expanded="false" aria-controls="nav-links">☰</button>
+        <ul class="nav-links" id="nav-links">
             <li><a href="#about">Rólam</a></li>
             <li><a href="#sneak">Projektek</a></li>
             <li><a href="#ideas">Ötletek</a></li>
             <li><a href="#experience">Játéktesztelés</a></li>
             <li><a href="#contact">Kapcsolat</a></li>
             <li class="lang-dropdown">
-                <button class="lang-btn">Nyelv ▾</button>
+                <button class="lang-btn" aria-haspopup="true" aria-expanded="false">Nyelv ▾</button>
                 <div class="lang-menu">
                     <a href="index.html">English</a>
                     <a href="index_hu.html">Magyar</a>
@@ -27,8 +39,8 @@
         </ul>
     </nav>
 
-    <img src="media/graphics/left_side_fix.png" class="side-art left-art sketch-asset">
-    <img src="media/graphics/right_side_fix.png" class="side-art right-art sketch-asset">
+    <img src="media/graphics/left_side_fix.png" class="side-art left-art sketch-asset" alt="" aria-hidden="true">
+    <img src="media/graphics/right_side_fix.png" class="side-art right-art sketch-asset" alt="" aria-hidden="true">
 
     <div class="container">
         <header id="hero" class="site-header reveal">
@@ -38,7 +50,7 @@
             </div>
             
             <p class="hero-subtitle">
-                Programtervező Informatikus Hallgató | Pécs, Magyarország
+                Programtervező Informatikus Hallgató | Technikai Tervező | Pécs, Magyarország
             </p>
             
             <div style="margin-top: 2rem;">
@@ -58,7 +70,7 @@
                     <p>Olyan együttműködő környezetben tudok a legjobban kibontakozni, ahol a technikai korlátok találkoznak a kreatív problémamegoldással. Erős szenvedélyem van olyan dolgok alkotása iránt, amik jelentenek valamit az emberek számára. Jelenleg <b>nyári szakmai gyakorlatot</b> keresek, ahol hozzájárulhatok a fejlesztési folyamatokhoz és iparági szakértőktől tanulhatok. Szabadidőmben szeretek videojátékokkal játszani, origamizni, Steam kritikákat írni, és a játékmeneteinkből vicces videókat készíteni a barátaimnak.</p>
                 </div>
                 <div class="about-image-container">
-                    <img src="media/graphics/me.png" alt="Mucska Márk" class="about-img">
+                    <img src="media/graphics/me.png" alt="Mucska Márk" class="about-img" loading="lazy">
                     <span class="me-caption">- Én</span>
                 </div>
             </div>
@@ -71,20 +83,20 @@
             
             <p>Egy intenzív, 5 napos játéktervező és -fejlesztő program keretében készült Utrechtben, fókuszban a gyors prototípus-készítéssel és az interdiszciplináris együttműködéssel. A cél egy <b>kooperatív puzzle játék</b> megtervezése és prototípusának elkészítése volt a nulláról öt nap alatt, a következő kulcsszó alapján: <b>"Sajt"</b>.</p>
             
-            <img src="media/sneak/sneak_4.png" class="feature-img hover-lift" alt="Title Screen">
+            <img src="media/sneak/sneak_4.png" class="feature-img hover-lift" alt="Title Screen" loading="lazy">
             
             <p>Egy kis, <b>3 fős csapatként</b> versenyeztünk nagyobb, 5 fős csoportok ellen, így gyorsan kellett olyan mechanikákat prototipizálnunk, amelyek elég csiszoltnak tűntek a <b>"Legjobb Játék"</b> díj elnyeréséhez. Fő fejlesztőként én voltam a "ragasztó", ami játszhatóvá tette a játékot: <b>játékosrendszerek szkriptelése a kooperatív mozgáshoz, moduláris, interaktív keretrendszer építése a feladványokhoz, technikai horgonyként való működés a pályaintegráció során, valamint együttműködés a feladványok tervezésében.</b></p>
 
             <div class="gallery-grid dynamic-grid">
-                <img src="media/sneak/sneak_6.png" class="hover-lift">
-                <img src="media/sneak/sneak_1.gif" class="hover-lift">
-                <img src="media/sneak/sneak_2.gif" class="hover-lift">
-                <img src="media/sneak/sneak_3.gif" class="hover-lift">
+                <img src="media/sneak/sneak_6.png" class="hover-lift" alt="Squeak or Sneak pálya" loading="lazy">
+                <video src="media/sneak/sneak_1.mp4" poster="media/sneak/sneak_1.jpg" class="hover-lift" loop muted playsinline aria-label="Játékmenet részlet"></video>
+                <video src="media/sneak/sneak_2.mp4" poster="media/sneak/sneak_2.jpg" class="hover-lift" loop muted playsinline aria-label="Játékmenet részlet"></video>
+                <video src="media/sneak/sneak_3.mp4" poster="media/sneak/sneak_3.jpg" class="hover-lift" loop muted playsinline aria-label="Játékmenet részlet"></video>
             </div>
 
             <p>A 6 versengő csapat közül a Squeak or Sneak nyerte a <b>"Legjobb Játék"</b> díjat. Bár mi voltunk a legkisebb csapat, mi nyújtottuk a legstabilabb és mechanikailag legteljesebb élményt, bizonyítva, hogy szoros határidőn belül is tudjuk priorizálni a "szórakozás faktort" és a technikai stabilitást.</p>
             
-            <img src="media/sneak/sneak_5.png" class="hover-lift" style="max-width: 500px; margin: 2rem auto; display: block;" alt="Caught Screen">
+            <img src="media/sneak/sneak_5.png" class="hover-lift" style="max-width: 500px; margin: 2rem auto; display: block;" alt="Caught Screen" loading="lazy">
         </section>
 
         <section id="doodle" class="reveal">
@@ -104,10 +116,10 @@
             </ul>
 
             <div class="gallery-grid dynamic-grid">
-                <img src="media/doodle/doodle_1.gif" class="doodle-run-frame hover-lift">
-                <img src="media/doodle/doodle_2.gif" class="doodle-run-frame hover-lift">
-                <img src="media/doodle/doodle_3.gif" class="doodle-run-frame hover-lift">
-                <img src="media/doodle/doodle_4.gif" class="doodle-run-frame hover-lift">
+                <video src="media/doodle/doodle_1.mp4" poster="media/doodle/doodle_1.jpg" class="doodle-run-frame hover-lift" loop muted playsinline aria-label="Játékmenet részlet"></video>
+                <video src="media/doodle/doodle_2.mp4" poster="media/doodle/doodle_2.jpg" class="doodle-run-frame hover-lift" loop muted playsinline aria-label="Játékmenet részlet"></video>
+                <video src="media/doodle/doodle_3.mp4" poster="media/doodle/doodle_3.jpg" class="doodle-run-frame hover-lift" loop muted playsinline aria-label="Játékmenet részlet"></video>
+                <video src="media/doodle/doodle_4.mp4" poster="media/doodle/doodle_4.jpg" class="doodle-run-frame hover-lift" loop muted playsinline aria-label="Játékmenet részlet"></video>
             </div>
 
             <p>Az eredmény egy teljesen játszható platformer élmény, amely mélyebb megértést adott arról, hogyan befolyásolják az interakciók a játékosok frusztrációját és elégedettségét.</p>
@@ -119,14 +131,14 @@
             <p>Folyamatosan <b>vázlatokat készítek és prototipizálok új mechanikákat</b>, hogy kísérleti játékmeneteket fedezzek fel. Van néhány ötletem és vázlatom, amiket itt szeretnék megmutatni.</p>
 
             <div class="ideas-grid dynamic-grid">
-                <div class="idea-item" onclick="openLB('ideas',0)"><img src="media/ideas/bullet_plat.png" class="idea-frame"><p><strong>Lövedék Platformer</strong></p></div>
-                <div class="idea-item" onclick="openLB('ideas',1)"><img src="media/ideas/infinijump.png" class="idea-frame"><p><strong>Végtelen Ugrás</strong></p></div>
-                <div class="idea-item" onclick="openLB('ideas',2)"><img src="media/ideas/possum.png" class="idea-frame"><p><strong>Oposszum Játék</strong></p></div>
-                <div class="idea-item" onclick="openLB('ideas',3)"><img src="media/ideas/indiv.png" class="idea-frame"><p><strong>Individualista</strong></p></div>
-                <div class="idea-item" onclick="openLB('ideas',4)"><img src="media/ideas/sneeze_sim.png" class="idea-frame"><p><strong>Tüsszentés Szimulátor</strong></p></div>
-                <div class="idea-item" onclick="openLB('ideas',5)"><img src="media/ideas/speed.png" class="idea-frame"><p><strong>Sebesség Koncepció</strong></p></div>
-                <div class="idea-item" onclick="openLB('ideas',6)"><img src="media/ideas/concept_art.png" class="idea-frame"><p><strong>Környezet Koncepció</strong></p></div>
-                <div class="idea-item" onclick="openLB('ideas',7)"><img src="media/ideas/ideas.png" class="idea-frame"><p><strong>Környezet Koncepció</strong></p></div>
+                <div class="idea-item" role="button" tabindex="0" onclick="openLB('ideas',0)"><img src="media/ideas/bullet_plat.png" class="idea-frame" alt="Lövedék Platformer" loading="lazy"><p><strong>Lövedék Platformer</strong></p></div>
+                <div class="idea-item" role="button" tabindex="0" onclick="openLB('ideas',1)"><img src="media/ideas/infinijump.png" class="idea-frame" alt="Végtelen Ugrás" loading="lazy"><p><strong>Végtelen Ugrás</strong></p></div>
+                <div class="idea-item" role="button" tabindex="0" onclick="openLB('ideas',2)"><img src="media/ideas/possum.png" class="idea-frame" alt="Oposszum Játék" loading="lazy"><p><strong>Oposszum Játék</strong></p></div>
+                <div class="idea-item" role="button" tabindex="0" onclick="openLB('ideas',3)"><img src="media/ideas/indiv.png" class="idea-frame" alt="Individualista" loading="lazy"><p><strong>Individualista</strong></p></div>
+                <div class="idea-item" role="button" tabindex="0" onclick="openLB('ideas',4)"><img src="media/ideas/sneeze_sim.png" class="idea-frame" alt="Tüsszentés Szimulátor" loading="lazy"><p><strong>Tüsszentés Szimulátor</strong></p></div>
+                <div class="idea-item" role="button" tabindex="0" onclick="openLB('ideas',5)"><img src="media/ideas/speed.png" class="idea-frame" alt="Sebesség Koncepció" loading="lazy"><p><strong>Sebesség Koncepció</strong></p></div>
+                <div class="idea-item" role="button" tabindex="0" onclick="openLB('ideas',6)"><img src="media/ideas/concept_art.png" class="idea-frame" alt="Környezet Koncepció" loading="lazy"><p><strong>Környezet Koncepció</strong></p></div>
+                <div class="idea-item" role="button" tabindex="0" onclick="openLB('ideas',7)"><img src="media/ideas/ideas.png" class="idea-frame" alt="Furcsa Tárgyak/Lények" loading="lazy"><p><strong>Furcsa Tárgyak/Lények</strong></p></div>
             </div>
         </section>
 
@@ -153,7 +165,7 @@
                 <a href="https://www.youtube.com/@robbingisgood" target="_blank">Youtube</a>
             </div>
             
-            <img src="media/graphics/bottom_of_page.png" class="footer-art sketch-asset" alt="Footer sketch art">
+            <img src="media/graphics/bottom_of_page.png" class="footer-art sketch-asset" alt="Footer sketch art" loading="lazy">
             
             <p style="margin-top: 2rem; font-size: 0.7rem; color: #888; display: block; background: transparent;">© 2026 MUCSKA MÁRK</p>
         </footer>
@@ -180,7 +192,7 @@
             {src: 'media/ideas/sneeze_sim.png',  cap: 'Tüsszentés Szimulátor'},
             {src: 'media/ideas/speed.png',       cap: 'Sebesség Koncepció'},
             {src: 'media/ideas/concept_art.png', cap: 'Környezet Koncepció'},
-            {src: 'media/ideas/ideas.png',       cap: 'Környezet Koncepció'}
+            {src: 'media/ideas/ideas.png',       cap: 'Furcsa Tárgyak/Lények'}
         ]
     };
 
@@ -263,6 +275,45 @@
         }
       });
     });
+    // Mobile menu toggle
+    const nav = document.querySelector('nav');
+    const navToggle = document.querySelector('.nav-toggle');
+    navToggle.addEventListener('click', () => {
+        const open = nav.classList.toggle('nav-open');
+        navToggle.setAttribute('aria-expanded', open);
+    });
+    document.querySelectorAll('.nav-links a[href^="#"]').forEach(a => a.addEventListener('click', () => {
+        nav.classList.remove('nav-open');
+        navToggle.setAttribute('aria-expanded', 'false');
+    }));
+
+    // Language menu: open on tap/click as well as hover
+    const langDrop = document.querySelector('.lang-dropdown');
+    const langBtn = document.querySelector('.lang-btn');
+    langBtn.addEventListener('click', e => {
+        e.stopPropagation();
+        const open = langDrop.classList.toggle('open');
+        langBtn.setAttribute('aria-expanded', open);
+    });
+    document.addEventListener('click', e => {
+        if (!langDrop.contains(e.target)) {
+            langDrop.classList.remove('open');
+            langBtn.setAttribute('aria-expanded', 'false');
+        }
+    });
+
+    // Idea cards: open with Enter/Space for keyboard users
+    document.querySelectorAll('.idea-item').forEach(item => item.addEventListener('keydown', e => {
+        if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); item.click(); }
+    }));
+    // Play gameplay clips only while they are on screen (saves battery and data)
+    const clipObserver = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) entry.target.play().catch(() => {});
+            else entry.target.pause();
+        });
+    }, { threshold: 0.25 });
+    document.querySelectorAll('.gallery-grid video').forEach(v => clipObserver.observe(v));
     </script>
 </body>
 </html>

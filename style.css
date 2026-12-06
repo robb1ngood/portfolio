@@ -611,3 +611,67 @@ img, video {
 .lang-dropdown .lang-menu a::after {
     display: none;
 }
+
+/* --- GAMEPLAY VIDEOS (replaced the heavy GIFs) --- */
+.gallery-grid video {
+    width: 100%;
+    height: auto;
+    display: block;
+    background: #fff;
+}
+
+.gallery-grid video.doodle-run-frame {
+    border: 1px solid black;
+    padding: 2px;
+    border-radius: 2px;
+    box-sizing: border-box;
+}
+
+/* --- MOBILE MENU --- */
+.nav-toggle {
+    display: none;
+    background: white;
+    border: 2px solid black;
+    border-radius: 6px;
+    font-size: 1.4rem;
+    line-height: 1;
+    padding: 0.2rem 0.6rem;
+    cursor: pointer;
+    box-shadow: 3px 3px 0 black;
+}
+
+/* Language menu opens on tap/click too */
+.lang-dropdown.open .lang-menu {
+    opacity: 1;
+    visibility: visible;
+}
+
+@media (max-width: 800px) {
+    .nav-logo { font-size: 1.1rem; }
+    .nav-toggle { display: block; }
+    nav.nav-open .nav-links {
+        display: flex;
+        flex-direction: column;
+        gap: 1.2rem;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: white;
+        border-bottom: 2px solid black;
+        padding: 1.2rem 1.5rem;
+    }
+    nav.nav-open .lang-dropdown:not(.open) .lang-menu { display: none; }
+    nav.nav-open .lang-menu {
+        position: static;
+        margin-top: 0.8rem;
+        box-shadow: none;
+    }
+    .lb-inner { width: 95vw; }
+}
+
+/* Keyboard focus outline for idea cards */
+.idea-item:focus-visible {
+    outline: 2px dashed black;
+    outline-offset: 4px;
+}
