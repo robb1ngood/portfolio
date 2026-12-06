@@ -99,8 +99,32 @@
             <img src="media/sneak/sneak_5.png" class="hover-lift" style="max-width: 500px; margin: 2rem auto; display: block;" alt="Caught Screen" loading="lazy">
         </section>
 
+        <section id="thesis" class="reveal">
+            <h2>2.2 / Szakdolgozati Játék</h2>
+            <br>
+            <span class="project-meta">Egyéni Fejlesztő (Tervezés &amp; Programozás) | Godot (GDScript) | 3 Hónap (Szakdolgozat)</span>
+
+            <p>Egy rövid, <b>felülnézetes 2D-s puzzle-kalandjáték</b> Godotban. A játékos egy szigetről próbál hazajutni, ehhez pedig <b>kincseket</b> kell találnia, amelyek <b>puzzle-ok, ellenségek és küldetések</b> mögött rejtőznek. A játékban <b>két pálya, öt puzzle, kétféle ellenfél</b> és egy záróképernyő található, és önállóan futtatható Windowson. Három hónap alatt készítettem el, miközben a szakdolgozatomat is írtam róla. <a href="https://github.com/robb1ngood/thesis-game" target="_blank" rel="noopener">Itt érhető el GitHubon</a>.</p>
+            <br><br>
+            <p>A fő célom az volt, hogy sok, egymásra ható játékelemet <b>egymástól függetlenül és újrafelhasználhatóan</b> valósítsak meg:</p><br>
+
+            <ul class="doodle-list">
+                <li><b>Moduláris elemek</b>: Minden játékelem külön scene saját szkripttel, és signalokon keresztül kommunikálnak egymással. Új puzzle-ok a meglévő elemek összekapcsolásával, új kód írása nélkül hozhatók létre.</li>
+                <li><b>Megmaradó világ</b>: Egy globális SceneManager tárolja a puzzle-ok és tárgyak állapotát a pályák közötti váltáskor.</li>
+                <li><b>Interakciós szabályok</b>: Az ütközési rétegek és maszkok határozzák meg, mi mivel léphet kapcsolatba.</li>
+                <li><b>Tesztelés</b>: Unit tesztek a puzzle-logikára a GUT bővítménnyel, saját naplózó a teljesítmény mérésére különböző gépeken, és öt tesztelő, akik végigjátszották a játékot, hibákat kerestek és véleményezték.</li>
+            </ul>
+
+            <div class="gallery-grid dynamic-grid">
+                <video src="media/thesis/thesis_1.mp4" poster="media/thesis/thesis_1.jpg" class="hover-lift" loop muted playsinline aria-label="Szakdolgozati játék játékmenet részlet 1"></video>
+                <video src="media/thesis/thesis_2.mp4" poster="media/thesis/thesis_2.jpg" class="hover-lift" loop muted playsinline aria-label="Szakdolgozati játék játékmenet részlet 2"></video>
+                <video src="media/thesis/thesis_3.mp4" poster="media/thesis/thesis_3.jpg" class="hover-lift" loop muted playsinline aria-label="Szakdolgozati játék játékmenet részlet 3"></video>
+                <video src="media/thesis/thesis_4.mp4" poster="media/thesis/thesis_4.jpg" class="hover-lift" loop muted playsinline aria-label="Szakdolgozati játék játékmenet részlet 4"></video>
+            </div>
+        </section>
+
         <section id="doodle" class="reveal">
-            <h2>2.2 / Doodle Run</h2>
+            <h2>2.3 / Doodle Run</h2>
             <br>
             <span class="project-meta">Egyéni Fejlesztő (Tervezés, Grafika & Logika) | Construct 3 | 1 Hét</span>
             

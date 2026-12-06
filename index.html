@@ -102,8 +102,32 @@
             <img src="media/sneak/sneak_5.png" class="hover-lift" style="max-width: 500px; margin: 2rem auto; display: block;" alt="Caught Screen" loading="lazy">
         </section>
 
+        <section id="thesis" class="reveal">
+            <h2>2.2 / Thesis Game</h2>
+            <br>
+            <span class="project-meta">Solo Developer (Design &amp; Programming) | Godot (GDScript) | 3 Months (BSc Thesis)</span>
+
+            <p>A short <b>top-down 2D puzzle adventure</b> made in Godot. Stranded on an island, the player has to find the <b>treasures</b> that will get them home, hidden behind <b>puzzles, enemies and quests</b>. The game has <b>two levels, five puzzles, two enemy types</b> and an ending screen, and runs as a standalone Windows game. I built it over three months while writing my thesis about it. You can find it <a href="https://github.com/robb1ngood/thesis-game" target="_blank" rel="noopener">on GitHub</a>.</p>
+            <br><br>
+            <p>My main goal was to build many interacting game elements that stay <b>independent and reusable</b>:</p><br>
+
+            <ul class="doodle-list">
+                <li><b>Modular elements</b>: Every element is its own scene with its own script, and they communicate through signals. New puzzles can be made just by connecting existing elements, without writing new code.</li>
+                <li><b>Persistent world</b>: A global SceneManager remembers the state of puzzles and objects when the player moves between levels.</li>
+                <li><b>Interaction rules</b>: Collision layers and masks decide what can interact with what.</li>
+                <li><b>Testing</b>: Unit tests for the puzzle logic with the GUT plugin, a custom logger to measure performance on different PCs, and full playthroughs by five playtesters who hunted for bugs and gave feedback.</li>
+            </ul>
+
+            <div class="gallery-grid dynamic-grid">
+                <video src="media/thesis/thesis_1.mp4" poster="media/thesis/thesis_1.jpg" class="hover-lift" loop muted playsinline aria-label="Thesis game gameplay clip 1"></video>
+                <video src="media/thesis/thesis_2.mp4" poster="media/thesis/thesis_2.jpg" class="hover-lift" loop muted playsinline aria-label="Thesis game gameplay clip 2"></video>
+                <video src="media/thesis/thesis_3.mp4" poster="media/thesis/thesis_3.jpg" class="hover-lift" loop muted playsinline aria-label="Thesis game gameplay clip 3"></video>
+                <video src="media/thesis/thesis_4.mp4" poster="media/thesis/thesis_4.jpg" class="hover-lift" loop muted playsinline aria-label="Thesis game gameplay clip 4"></video>
+            </div>
+        </section>
+
         <section id="doodle" class="reveal">
-            <h2>2.2 / Doodle Run</h2>
+            <h2>2.3 / Doodle Run</h2>
             <br>
             <span class="project-meta">Solo Developer (Design, Art, & Logic) | Construct 3 | 1 Week</span>
             

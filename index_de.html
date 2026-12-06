@@ -99,8 +99,32 @@
             <img src="media/sneak/sneak_5.png" class="hover-lift" style="max-width: 500px; margin: 2rem auto; display: block;" alt="Caught Screen" loading="lazy">
         </section>
 
+        <section id="thesis" class="reveal">
+            <h2>2.2 / Bachelorarbeit-Spiel</h2>
+            <br>
+            <span class="project-meta">Einzelentwickler (Design &amp; Programmierung) | Godot (GDScript) | 3 Monate (Bachelorarbeit)</span>
+
+            <p>Ein kurzes <b>2D-Puzzle-Abenteuer in Top-down-Perspektive</b>, entwickelt in Godot. Der Spieler ist auf einer Insel gestrandet und muss <b>Schätze</b> finden, um nach Hause zu kommen. Diese sind hinter <b>Rätseln, Gegnern und Quests</b> versteckt. Das Spiel umfasst <b>zwei Level, fünf Rätsel, zwei Gegnertypen</b> und einen Abschlussbildschirm und läuft eigenständig unter Windows. Ich habe es in drei Monaten entwickelt, während ich parallel meine Abschlussarbeit darüber geschrieben habe. Ihr findet es <a href="https://github.com/robb1ngood/thesis-game" target="_blank" rel="noopener">auf GitHub</a>.</p>
+            <br><br>
+            <p>Mein Hauptziel war es, viele miteinander interagierende Spielelemente zu bauen, die <b>unabhängig und wiederverwendbar</b> bleiben:</p><br>
+
+            <ul class="doodle-list">
+                <li><b>Modulare Elemente</b>: Jedes Element ist eine eigene Szene mit eigenem Skript, und die Elemente kommunizieren über Signale. Neue Rätsel entstehen durch das Verbinden vorhandener Elemente, ganz ohne neuen Code.</li>
+                <li><b>Persistente Welt</b>: Ein globaler SceneManager speichert den Zustand von Rätseln und Objekten, wenn der Spieler zwischen Leveln wechselt.</li>
+                <li><b>Interaktionsregeln</b>: Kollisionsebenen und -masken bestimmen, was mit was interagieren kann.</li>
+                <li><b>Testen</b>: Unit-Tests für die Rätsellogik mit dem GUT-Plugin, ein eigener Logger zur Leistungsmessung auf verschiedenen PCs und komplette Durchläufe von fünf Testspielern, die nach Fehlern suchten und Feedback gaben.</li>
+            </ul>
+
+            <div class="gallery-grid dynamic-grid">
+                <video src="media/thesis/thesis_1.mp4" poster="media/thesis/thesis_1.jpg" class="hover-lift" loop muted playsinline aria-label="Gameplay-Clip des Abschlussarbeit-Spiels 1"></video>
+                <video src="media/thesis/thesis_2.mp4" poster="media/thesis/thesis_2.jpg" class="hover-lift" loop muted playsinline aria-label="Gameplay-Clip des Abschlussarbeit-Spiels 2"></video>
+                <video src="media/thesis/thesis_3.mp4" poster="media/thesis/thesis_3.jpg" class="hover-lift" loop muted playsinline aria-label="Gameplay-Clip des Abschlussarbeit-Spiels 3"></video>
+                <video src="media/thesis/thesis_4.mp4" poster="media/thesis/thesis_4.jpg" class="hover-lift" loop muted playsinline aria-label="Gameplay-Clip des Abschlussarbeit-Spiels 4"></video>
+            </div>
+        </section>
+
         <section id="doodle" class="reveal">
-            <h2>2.2 / Doodle Run</h2>
+            <h2>2.3 / Doodle Run</h2>
             <br>
             <span class="project-meta">Einzelentwickler (Design, Kunst & Logik) | Construct 3 | 1 Woche</span>
             
